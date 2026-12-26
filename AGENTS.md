@@ -22,6 +22,8 @@ make examples              # regenerate the *.example.* files (US agencies only)
 
 After a deploy, check that `md5sum /init/pm3tap/pm3tap` matches `build/pm3tap`. The log (`journalctl -u pm3tap`) says `reader ready` when it's up, about a minute later, after it has pre-rendered every screen. If you change `agencies.json` and `cards.json` together (for example, renaming an agency), push both at once. Before overwriting the device's `cards.json`, diff it against yours in case cards were enrolled there.
 
+**Before every push**, run `make examples` if `agencies.json`, `cards.json` or `ASSET_SOURCES.md` has changed, and commit the result. In Claude Code, a hook in [.claude/settings.json](.claude/settings.json) blocks `git push` while the committed examples are out of date (`scripts/make-examples --check`). It checks before the command runs, so commit and push in separate commands. Other agents, and pushes from a terminal, have only this instruction.
+
 ## Working on the device
 
 - **Root SSH, BusyBox shell:** there's no `awk`, and `timeout` takes `-t`. Run detached jobs with `systemd-run --unit=<name>`. The device clock is set to US Central time.

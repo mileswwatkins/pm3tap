@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "grep -qE 'git.*[[:space:]]push' || exit 0; cd \"$CLAUDE_PROJECT_DIR\" && scripts/make-examples --check",
+            "timeout": 30,
+            "onFailure": "block",
+            "statusMessage": "Checking the example files are up to date"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -9,3 +9,5 @@ assets/
 agencies.json
 cards.json
 ASSET_SOURCES.md
+# Personal Claude Code settings
+.claude/settings.local.json
