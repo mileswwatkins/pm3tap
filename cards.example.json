@@ -1,0 +1,189 @@
+{
+  "cards": [
+    {
+      "id": "miami",
+      "name": "Miami EASY Card",
+      "agency": "miami",
+      "match": {
+        "uids": [
+          "00000000000001"
+        ]
+      }
+    },
+    {
+      "id": "la_tap",
+      "name": "TAP (Los Angeles)",
+      "agency": "los_angeles",
+      "match": {
+        "uids": [
+          "00000002"
+        ]
+      }
+    },
+    {
+      "id": "twin_cities",
+      "name": "Go-To Card (Twin Cities)",
+      "agency": "twin_cities",
+      "match": {
+        "uids": [
+          "00000003"
+        ]
+      }
+    },
+    {
+      "id": "clipper",
+      "name": "Clipper",
+      "agency": "bay_area",
+      "match": {
+        "uids": [
+          "00000000000004"
+        ],
+        "desfire_aids": [
+          "F21190"
+        ]
+      }
+    },
+    {
+      "id": "holo",
+      "name": "HOLO (Honolulu)",
+      "agency": "honolulu",
+      "match": {
+        "uids": [
+          "00000000000005"
+        ]
+      }
+    },
+    {
+      "id": "ventra",
+      "name": "Ventra",
+      "agency": "chicago",
+      "match": {
+        "uids": [
+          "00000000000006"
+        ]
+      }
+    },
+    {
+      "id": "smartrip",
+      "name": "SmarTrip",
+      "agency": "washington_dc",
+      "match": {
+        "uids": [
+          "00000000000007"
+        ]
+      }
+    },
+    {
+      "id": "connectcard",
+      "name": "ConnectCard",
+      "agency": "pittsburgh",
+      "match": {
+        "uids": [
+          "00000008"
+        ]
+      }
+    },
+    {
+      "id": "go_ct",
+      "name": "GO CT",
+      "agency": "connecticut",
+      "match": {
+        "uids": [
+          "00000000000009"
+        ],
+        "desfire_aids": [
+          "F212A0"
+        ]
+      }
+    },
+    {
+      "id": "ripta_wave",
+      "name": "Wave",
+      "agency": "rhode_island",
+      "match": {
+        "uids": [
+          "0000000000000A"
+        ],
+        "desfire_aids": [
+          "F213A0"
+        ]
+      }
+    },
+    {
+      "id": "charlie",
+      "name": "CharlieCard",
+      "agency": "boston",
+      "match": {
+        "uids": [
+          "0000000B"
+        ]
+      }
+    },
+    {
+      "id": "sd_compass",
+      "name": "San Diego Compass",
+      "agency": "san_diego",
+      "match": {
+        "uids": [
+          "0000000C"
+        ]
+      }
+    },
+    {
+      "id": "orca",
+      "name": "ORCA",
+      "agency": "puget_sound",
+      "match": {
+        "uids": [
+          "0000000000000D"
+        ],
+        "desfire_aids": [
+          "F213F0"
+        ]
+      }
+    },
+    {
+      "id": "people_mover",
+      "name": "People Mover",
+      "agency": "anchorage",
+      "match": {
+        "uids": [
+          "0000000E"
+        ]
+      }
+    },
+    {
+      "id": "breeze",
+      "name": "Breeze",
+      "agency": "atlanta",
+      "match": {
+        "uids": [
+          "0000000000000F"
+        ]
+      }
+    },
+    {
+      "id": "valley_metro",
+      "name": "Valley Metro",
+      "agency": "phoenix",
+      "match": {
+        "uids": [
+          "00000000000010"
+        ],
+        "desfire_aids": [
+          "F21050"
+        ]
+      }
+    },
+    {
+      "id": "omny",
+      "name": "OMNY",
+      "agency": "new_york",
+      "match": {
+        "uids": [
+          "00000000000011"
+        ]
+      }
+    }
+  ]
+}

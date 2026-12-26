@@ -1,0 +1,11 @@
+build/
+preview/
+*.log
+assetgen/
+# Agency screens and chimes: third-party IP, kept out of the repo (sources in ASSET_SOURCES.md)
+assets/
+# Your own agencies, cards (with their UIDs) and asset sources. The shareable
+# versions, US agencies only, are the *.example.* files (make examples).
+agencies.json
+cards.json
+ASSET_SOURCES.md

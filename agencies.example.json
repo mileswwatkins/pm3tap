@@ -1,0 +1,95 @@
+{
+  "volume": "103",
+  "audio_rate_hz": 49434,
+  "idle_image": "",
+  "idle_rotate": "10m",
+  "unknown_chime": "",
+  "agencies": [
+    {
+      "id": "anchorage",
+      "name": "People Mover",
+      "bg_color": "#FFFFFF"
+    },
+    {
+      "id": "atlanta",
+      "name": "MARTA",
+      "bg_color": "#040A06"
+    },
+    {
+      "id": "bay_area",
+      "name": "Clipper (SF Bay Area)",
+      "bg_color": "#0A55F0"
+    },
+    {
+      "id": "boston",
+      "name": "MBTA",
+      "bg_color": "#22505A"
+    },
+    {
+      "id": "chicago",
+      "name": "Ventra (CTA / Pace)",
+      "bg_color": "#0A7A52"
+    },
+    {
+      "id": "connecticut",
+      "name": "CTtransit",
+      "bg_color": "#1F3354"
+    },
+    {
+      "id": "honolulu",
+      "name": "HOLO (TheBus / Skyline)",
+      "bg_color": "#000000"
+    },
+    {
+      "id": "los_angeles",
+      "name": "LA Metro",
+      "bg_color": "#08B84E"
+    },
+    {
+      "id": "miami",
+      "name": "Miami-Dade Transit",
+      "bg_color": "#2063D6"
+    },
+    {
+      "id": "new_york",
+      "name": "MTA New York",
+      "bg_color": "#000000"
+    },
+    {
+      "id": "phoenix",
+      "name": "Valley Metro",
+      "bg_color": "#FFFFFF"
+    },
+    {
+      "id": "pittsburgh",
+      "name": "Pittsburgh Regional Transit",
+      "bg_color": "#70BA23"
+    },
+    {
+      "id": "puget_sound",
+      "name": "ORCA (Puget Sound)",
+      "bg_color": "#000000"
+    },
+    {
+      "id": "rhode_island",
+      "name": "RIPTA",
+      "bg_color": "#000000"
+    },
+    {
+      "id": "san_diego",
+      "name": "San Diego MTS",
+      "bg_color": "#A9B590"
+    },
+    {
+      "id": "twin_cities",
+      "name": "Metro Transit",
+      "bg_color": "#FFFFFF"
+    },
+    {
+      "id": "washington_dc",
+      "name": "WMATA",
+      "bg_color": "#181A24",
+      "silent": true
+    }
+  ]
+}

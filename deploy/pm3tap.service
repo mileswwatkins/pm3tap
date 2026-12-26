@@ -1,0 +1,16 @@
+[Unit]
+Description=pm3tap multi-agency transit card reader
+# init-rc runs the stock startup scripts (EEPROM readout, USB-stick
+# autorun); let them finish first. The stock fare app (nx) and its proxy are
+# masked by `make install-service` so they never start: nx is linked into
+# multi-user.target from /usr/lib, so `systemctl disable` cannot stop it.
+After=init-rc.service
+
+[Service]
+ExecStartPre=/init/pm3tap/pm3tap-pre.sh
+ExecStart=/init/pm3tap/pm3tap run -config /init/pm3tap/agencies.json -log /init/pm3tap/taps.log
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
